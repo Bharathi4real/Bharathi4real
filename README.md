@@ -1,8 +1,8 @@
 <div align="center">
   <a href="https://kaviyabharathi.vercel.app/">
     <picture>
-      <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
-      <img src="assets/header.svg" width="100%" alt="Bharathi4real: Kaviyabharathi Gopalakrishnan, agentic AI and full-stack engineer in Coimbatore, India" />
+      <source media="(max-width: 600px)" srcset="assets/header-dark-mobile.svg" />
+      <img src="assets/header-dark.svg" width="100%" alt="Bharathi4real: Kaviyabharathi Gopalakrishnan, agentic AI and full-stack engineer in Coimbatore, India" />
     </picture>
   </a>
 </div>
